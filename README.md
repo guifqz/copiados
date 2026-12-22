@@ -1,6 +1,6 @@
 # Copiados
 
-Histórico do Ctrl+C para Windows, com texto e print. Win+V abre a lista; Enter ou um clique cola.
+Histórico do Ctrl+C para Windows, com texto e print. Win+V abre a lista onde está o mouse; Enter ou um clique cola.
 
 Aqui ficam só as versões publicadas. O código-fonte é privado.
 
@@ -15,7 +15,8 @@ isso, não consegue colar em janela de administrador. Se o Win+V ainda abrir o h
 ## Usar
 
 - Digite para buscar. Setas ou mouse escolhem, Enter ou clique cola, Esc fecha.
-- Ctrl+P fixa um item, Del apaga, Tab mostra só os prints.
+- Ctrl+P fixa um item, Del ou o X do item apaga, Tab mostra só os prints.
+- "Limpar todos" apaga tudo que não está fixado, na hora e sem volta.
 - Guarda até 10.000 itens ou 2 GB. O que está fixado não sai.
 - Cola só o texto, sem negrito nem cor. Arquivo copiado no Explorer não entra na lista.
 - O menu abre com Win+R, `copiados`, Enter: apagar tudo que não está fixado, procurar atualização, sair.
